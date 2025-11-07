@@ -90,6 +90,10 @@ Processing errors:
 * "Error": "There is a difference between the Bib numbers for the primary and secondary lists"
 * "Error": "There is a difference between the Category names for the primary and secondary lists"
 
+### Screenshot example
+
+
+<img width="946" height="639" alt="Screenshot 2025-11-07 at 16 53 38" src="https://github.com/user-attachments/assets/ca63f519-c8a5-4801-8bd8-b0495a1fa7a6" />
 
 
 
