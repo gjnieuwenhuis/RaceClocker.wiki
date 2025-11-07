@@ -11,7 +11,7 @@ When calling jsondata.php, the following parameters are required to be submitted
 * Refresh => Refresh rate in seconds
 * MaxDeviation => Maximum deviation in seconds between the primary and secondary times
 
-The explanation of these parameters can be found in the usage.html
+The detailed explanation of these parameters can be found in the usage.html
 
 ### Output
 
