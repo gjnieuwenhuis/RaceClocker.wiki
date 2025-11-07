@@ -4,12 +4,12 @@ The core of this application is the PHP script which creates the JSON data.
 
 ### Required parameters
 When calling jsondata.php, the following parameters are required to be submitted:
-* Location
-* PrimaryID
-* SecondaryID
-* Number
-* Refresh
-* MaxDeviation
+* Location => Either Start or Finish
+* PrimaryID => RaceClocker ID as found in the URL of the results page
+* SecondaryID => RaceClocker ID as found in the URL of the results page
+* Number => Number of times to show
+* Refresh => Refresh rate in seconds
+* MaxDeviation => Maximum deviation in seconds between the primary and secondary times
 
 The explanation of these parameters can be found in the usage.html
 
